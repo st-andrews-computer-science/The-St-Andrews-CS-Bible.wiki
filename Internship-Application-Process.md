@@ -19,7 +19,7 @@ The first stage of the application process, where the CVs are screened, is also 
 
 ## What should I expect at a programming interview?
 
-For all the information about the technical interviews, go [here](https://github.com/st-andrews-computer-science/internships-jobs-guide/wiki/technical-interview)
+For all the information about the technical interviews, go [here](https://github.com/st-andrews-computer-science/internships-jobs-guide/wiki/technical-interview).
 
 ## I tried, and tried, and tried, but still couldn’t get anything
 
