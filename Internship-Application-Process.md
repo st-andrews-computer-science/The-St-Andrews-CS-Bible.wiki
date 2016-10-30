@@ -1,10 +1,17 @@
-## So how do I get started?
+## Where can I find internships?
+ompanies have information about open internship positions on their websites as well as platforms like [Prospects](https://www.prospects.ac.uk/graduate-jobs), [Graduate Talent Pool](https://graduatetalentpoolsearch.direct.gov.uk/gtp/index), [TargetJob](https://targetjobs.co.uk/search/all#path=focus/ad_workexperience) and others. 
 
-- see what they want, location, etc, apply
+## How do I get started?
+
+Even before you start applying: start practising sample interview problems, expand your knowledge, participate in competitions and hackathons.
+
+Once you know what company to apply for: see what they want and compare it to what you can offer at the moment. You might need no learn something on your own or get more practice. Again, practice interview questions no matter what. You will need to polish up your CV or write it if you haven't written it yet. 
+
+Once you have applied, keep practising the interview questions. It is really the crucial part of the process. 
 
 ## What to expect during the selection process?
 
--cv, online presence
+The first stage of the application process, where the CVs are screened, is also the last one for a lot of applicants. You should put a considerable amount of effort to make your CV look special, string and convincing. To see more information about how to write your CV, go [here](https://github.com/st-andrews-computer-science/internships-jobs-guide/wiki/cv)
 
 ## How do I boost my chances of getting an interview?
 
@@ -12,17 +19,7 @@
 
 ## What should I expect at a programming interview?
 
-Companies do it in all sort of different ways, but generally, the schedule will be roughly the same. Your technical interview will last about an hour. You will most probably be asked to write a function, or, in some cases, more than just function. If you are doing the in-site interview, it will be on a whiteboard. If it is a Skype interview, you will be asked to do it in a text document which will be shared between you and the interviewer so they can see in live mode what you are doing. 
-
-After introducing themselves, the interviewer will describe a problem to you. The question is likely to be quite vague to encourage you to ask questions. You should do it, the interviewer is expecting them! It shows that you understand the question and a lot of your knowledge as well. If you do not understand the question at all, ask for more details. Sometimes having some examples will help you understand what is needed. 
-
-Take some ten seconds to think, but maybe it is even better if you do the thinking aloud because that gives the interviewer a lot of information about your thought process, unlike silence, which gives them nothing. And don't be afraid of thinking aloud - it is not bad if your initial thought is incorrect or naive as long as it progresses after that! Once you have an idea about how you are going to solve the problem, say it aloud to the interviewer. If it is incorrect, they will tell you that and try to help you direct your thoughts into the right direction. 
-
-Only after you have a good idea about how you are going to solve your problem should you start writing. If you are writing on a whiteboard, use your space wisely and start writing in the top left corner, but also leave some space between the lines in case you forget something. 
-
-Once you have finished writing, run through your solution for syntax errors and then run through it again with some edge case scenario to make sure it works correctly. 
-
-The interviewer might ask you questions about your solutions (e.g. the complexity of your solution) or challenge it, or build the next task on top of what you have already built. 
+For all the information about the technical interviews, go [here](https://github.com/st-andrews-computer-science/internships-jobs-guide/wiki/technical-interview)
 
 ## I tried, and tried, and tried, but still couldn’t get anything
 
