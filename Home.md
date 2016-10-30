@@ -12,8 +12,10 @@ The most important feature of this guide: you are more than welcome to add your 
 ## Guide Contents
 
 * [General information about internships](https://github.com/st-andrews-computer-science/internships-jobs-guide/wiki/Internships)
+        - here you'll find information about what is an internship, how and when to start applying, what you need to know to get an offer and what you need to show in your CV, and how to make most of it.
 * [Past intern experiences and contacts](https://github.com/st-andrews-computer-science/internships-jobs-guide/wiki/Interns)
+        - this is the page where everyone can share stories of their internships and find contacts if you are just looking for your first experience.
 * [General information about full-time positions](https://github.com/st-andrews-computer-science/internships-jobs-guide/wiki/Jobs-info)
+        - everything regarding the specifics of getting a job in technology is here. How to improve your CV, perform best during an interview, when to apply etc.
 * [St Andrews alumni stories and contacts](https://github.com/st-andrews-computer-science/internships-jobs-guide/wiki/Alumni)
-
-
+        - contacts of St Andrews alumni who work in technology and would like to share their contacts and/or success 
