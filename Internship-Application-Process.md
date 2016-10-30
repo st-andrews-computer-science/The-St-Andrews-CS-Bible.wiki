@@ -9,6 +9,10 @@ Once you know what company to apply for: see what they want and compare it to wh
 
 Once you have applied, keep practising the interview questions. It is really the crucial part of the process. 
 
+## When do I start?
+
+Different companies will have different application deadlines but a good idea would be to start as early as possible. Some companies open their applications in summer while the generally the interviews will happen in autumn. Although this varies from company to company.
+
 ## What to expect during the selection process?
 
 The first stage of the application process, where the CVs are screened, is also the last one for a lot of applicants. You should put a considerable amount of effort to make your CV look special, string and convincing. To see more information about how to write your CV, go [here](https://github.com/st-andrews-computer-science/internships-jobs-guide/wiki/Writing-a-CV).
