@@ -1,5 +1,5 @@
 # Welcome
-This guide is supposed to help you write your CV, nail your technical interviews and ultimately receive internship and job offers from your dream work place!
+This guide is here to help you write your CV, nail your technical interviews and ultimately receive internship and job offers from your dream work place!
 
 If you are a student and want to intern or work in Technology, you will probably have already heard about the fact that it is a pretty specific field and, in order to get a job, you need to show a different set of skills and go through quite a different screening and interview process than someone who applies for a job in any other field. 
 
