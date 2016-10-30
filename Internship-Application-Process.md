@@ -15,7 +15,9 @@ The first stage of the application process, where the CVs are screened, is also 
 
 ## How do I boost my chances of getting an interview?
 
--preparation, skills, skill enhancement in the long run
+First of all, you have to convince whoever you want to hire you immediately that you are good at what you're doing. Most often the first point of contact with a company is through your CV. It means that you should make it look amazing. For more advice on CV-writing, follow [this link](https://github.com/st-andrews-computer-science/internships-jobs-guide/wiki/cv).
+
+Secondly, there are a lot of other ways how you can keep your online presence. The most popular is, [LinkedIn](https://www.linkedin.com/). It is a good idea to have an account there and keep it up-to-date. LinkedIn profile can act as a preview to your CV.
 
 ## What should I expect at a programming interview?
 
