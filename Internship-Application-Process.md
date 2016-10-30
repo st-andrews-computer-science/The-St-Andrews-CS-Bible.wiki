@@ -11,11 +11,11 @@ Once you have applied, keep practising the interview questions. It is really the
 
 ## What to expect during the selection process?
 
-The first stage of the application process, where the CVs are screened, is also the last one for a lot of applicants. You should put a considerable amount of effort to make your CV look special, string and convincing. To see more information about how to write your CV, go [here](https://github.com/st-andrews-computer-science/internships-jobs-guide/wiki/cv).
+The first stage of the application process, where the CVs are screened, is also the last one for a lot of applicants. You should put a considerable amount of effort to make your CV look special, string and convincing. To see more information about how to write your CV, go [here](https://github.com/st-andrews-computer-science/internships-jobs-guide/wiki/Writing-a-CV).
 
 ## How do I boost my chances of getting an interview?
 
-First of all, you have to convince whoever you want to hire you immediately that you are good at what you're doing. Most often the first point of contact with a company is through your CV. It means that you should make it look amazing. For more advice on CV-writing, follow [this link](https://github.com/st-andrews-computer-science/internships-jobs-guide/wiki/cv).
+First of all, you have to convince whoever you want to hire you immediately that you are good at what you're doing. Most often the first point of contact with a company is through your CV. It means that you should make it look amazing. For more advice on CV-writing, follow [this link](https://github.com/st-andrews-computer-science/internships-jobs-guide/wiki/Writing-a-CV).
 
 Secondly, there are a lot of other ways how you can keep your online presence. The most popular is, [LinkedIn](https://www.linkedin.com/). It is a good idea to have an account there and keep it up-to-date. LinkedIn profile can act as a preview to your CV.
 
