@@ -11,6 +11,9 @@ The most important feature of this guide: you are more than welcome to add your 
 
 ## Guide Contents
 
-* [Internships](https://github.com/st-andrews-computer-science/internships-jobs-guide/wiki/Internships)
-* 
+* [General information about internships](https://github.com/st-andrews-computer-science/internships-jobs-guide/wiki/Internships)
+* [Past intern experiences and contacts](https://github.com/st-andrews-computer-science/internships-jobs-guide/wiki/Interns)
+* [General information about full-time positions](https://github.com/st-andrews-computer-science/internships-jobs-guide/wiki/Jobs-info)
+* [St Andrews alumni stories and contacts](https://github.com/st-andrews-computer-science/internships-jobs-guide/wiki/Alumni)
+
 
