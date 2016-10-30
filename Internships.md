@@ -18,13 +18,5 @@ Also, an internship gives you a better insight of how the company or an industry
 
 Another advantage is the fact that if you perform well during your internship, the company might give you a job offer, which in some cases makes it much easier to get a job offer using an internship as a stepping stone rather than directly applying for a graduate position. 
 
-## How do I get started?
-
-## What to expect during the selection process?
-
-## How do I boost my chances of getting an interview?
-
-## What should I expect at a programming interview?
-
-## I tried, and tried, and tried, but still couldn’t get anything
-
+## There's a company I would love to intern at. How do I get started?
+Find all the info about the whole application process [here](https://github.com/st-andrews-computer-science/internships-jobs-guide/wiki/Internship_application)
