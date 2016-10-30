@@ -1,0 +1,1 @@
+Getting a full-time position in Technology requires a completely different level of knowledge, confidence and proficiency.
