@@ -11,6 +11,6 @@ The most important feature of this guide: you are more than welcome to add your 
 
 ## Guide Contents
 
-* [Internships]()
+* [Internships](https://github.com/st-andrews-computer-science/internships-jobs-guide/wiki/Internships)
 * 
-* [Introduction](http://d3js.org/)
+
